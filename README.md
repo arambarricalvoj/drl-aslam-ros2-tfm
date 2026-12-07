@@ -1,8 +1,45 @@
-It will be available in English soon... :)
+# Unified Continuous-Control Exploration and Navigation with Twin Delayed DDPG and Dual Local–Global Map Representations in ROS 2 
 
-(El repositorio se completará y finalizará próximamente...)
+*Paper under review*
 
-El código se basa en los repositorios: https://github.com/iRobotEducation/create3_sim/tree/humble y https://github.com/tomasvr/turtlebot3_drlnav.
+**Authors**: 
+[Arambarri-Calvo¹, Javier¹](https://orcid.org/0009-0009-6567-5264); [Fernandez-Fernandez, Raul²](https://orcid.org/0000-0002-6279-5553); [Chacón, Jesús²](https://orcid.org/0000-0003-0898-3462)
+
+**Correspondence author**
+[Fernandez-Fernandez, Raul²](https://orcid.org/0000-0002-6279-5553): raufer06@ucm.es
+
+**Affiliations**: 
+
+  ¹: [ViSens Research Group](https://ehu-visens.org/), Department of Systems Engineering and Automation, Bilbao School of Engineering, University of the Basque Country (EHU), Bilbao, 48013, Biscay, Spain.
+
+  ²: [Department of Computer Architecture and Automation](https://www.ucm.es/dacya), Complutense University of Madrid (UCM), Madrid, 28040, Madrid, Spain
+
+**Repository**
+
+The current documentation is primarily in Spanish, as it was originally developed as part of a Master's Thesis (TFM). The documentation, including installation instructions, configuration guides, and usage instructions, will be progressively translated into English and updated as the paper review process progresses.
+
+**Code references**
+
+The development of this repository builds upon the code and implementations provided by the following projects:
+
+- https://github.com/iRobotEducation/create3_sim/tree/humble
+- https://github.com/tomasvr/turtlebot3_drlnav
+
+<!--It will be available in English soon... :)
+
+(El repositorio se completará y finalizará próximamente...)-->
+
+<!--El desarrollo de este repositorio se ha basado en el código y las implementaciones proporcionadas por los siguientes proyectos:
+https://github.com/iRobotEducation/create3_sim/tree/humble
+https://github.com/tomasvr/turtlebot3_drlnav
+
+El código se basa en los repositorios: https://github.com/iRobotEducation/create3_sim/tree/humble y https://github.com/tomasvr/turtlebot3_drlnav.-->
+
+<br>
+<details>
+<summary><strong>Previous documentation (to be progressively updated)</strong></summary>
+<small>
+
 
 # TFM: Control autónomo de un robot móvil usando ROS2, aprendizaje por refuerzo y SLAM
 - Autor: Javier Arambarri Calvo
@@ -190,3 +227,6 @@ En caso de querer inferenciar cuando el entrenamiento iba por 7.000 episodios:
 ```bash
 ros2 run turtlebot3_drl test_agent td3 td3_13_stage_9 7000
 ```
+
+</small>
+</details>
